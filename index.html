@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>온하루 — 나만의 올인원 다이어리</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="온하루" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#3D6B58" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAADCklEQVR4nO3cPW7UUBhA0RfEDiioWAdVqmwifcqUkajZwCwhG2APWQCrCtUgM9iQyQ+2L+dUU43e07v6ZFueubi8vX4cEPFu7QXAaxI0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJqU92svYMm3L19f/B0fPn56+UL+E1d3N2sv4VVsNmj+rYfD/c/Pe47bJQe/eTjc/xL4ngiaRXuMWtD80d6mtaB5kr1ELWhSBM2T7WFKC5qzbD1qQZMiaM625SktaFIETYqgeZatXnYImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBk+LvdBdc3d18X3sNb+XhcP957TW8FRN6RjnmMdr7E/SJ8mFPVfcpaFIETYqgT5RvmKaq+xT0jOphH5X357HdgvKhl5nQpAiaFEGTImhSBE2KoEkRNCmCJkXQpAiaFEGTImhSBE2KoEnx+uiC6m/uxmi/GmtCzyjHPEZ7f4I+UT7sqeo+BU2KoEkR9InyDdNUdZ+CnlE97KPy/jy2W1A+9DITmhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQpXh9dUP3N3RjtV2NN6BnlmMdo70/QJ8qHPVXdp6BJETQpgj5RvmGaqu5T0DOqh31U3p/HdgvKh15mQpMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQfMsV3c3ay9hlqBJETQpguZsW73cGEPQxAias2x5Oo8haM6w9ZjHEDQxguZJ9jCdx/AP/vzFXkI+MqFZtLeYxzChmbHHkI8EzRhj3xFPXVzeXj+uvQh4La6hSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCk/AB0SGq8ECCwWwAAAABJRU5ErkJggg==" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAADCklEQVR4nO3cPW7UUBhA0RfEDiioWAdVqmwifcqUkajZwCwhG2APWQCrCtUgM9iQyQ+2L+dUU43e07v6ZFueubi8vX4cEPFu7QXAaxI0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJqU92svYMm3L19f/B0fPn56+UL+E1d3N2sv4VVsNmj+rYfD/c/Pe47bJQe/eTjc/xL4ngiaRXuMWtD80d6mtaB5kr1ELWhSBM2T7WFKC5qzbD1qQZMiaM625SktaFIETYqgeZatXnYImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBk+LvdBdc3d18X3sNb+XhcP957TW8FRN6RjnmMdr7E/SJ8mFPVfcpaFIETYqgT5RvmKaq+xT0jOphH5X357HdgvKhl5nQpAiaFEGTImhSBE2KoEkRNCmCJkXQpAiaFEGTImhSBE2KoEnx+uiC6m/uxmi/GmtCzyjHPEZ7f4I+UT7sqeo+BU2KoEkR9InyDdNUdZ+CnlE97KPy/jy2W1A+9DITmhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQpXh9dUP3N3RjtV2NN6BnlmMdo70/QJ8qHPVXdp6BJETQpgj5RvmGaqu5T0DOqh31U3p/HdgvKh15mQpMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQfMsV3c3ay9hlqBJETQpguZsW73cGEPQxAias2x5Oo8haM6w9ZjHEDQxguZJ9jCdx/AP/vzFXkI+MqFZtLeYxzChmbHHkI8EzRhj3xFPXVzeXj+uvQh4La6hSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCk/AB0SGq8ECCwWwAAAABJRU5ErkJggg==" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%20%22%EC%98%A8%ED%95%98%EB%A3%A8%20%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC%22%2C%20%22short_name%22%3A%20%22%EC%98%A8%ED%95%98%EB%A3%A8%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%23FAF8F5%22%2C%20%22theme_color%22%3A%20%22%233D6B58%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAADCklEQVR4nO3cPW7UUBhA0RfEDiioWAdVqmwifcqUkajZwCwhG2APWQCrCtUgM9iQyQ%2B2L%2BdUU43e07v6ZFueubi8vX4cEPFu7QXAaxI0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJqU92svYMm3L19f/B0fPn56%2BUL%2BE1d3N2sv4VVsNmj%2BrYfD/c/Pe47bJQe/eTjc/xL4ngiaRXuMWtD80d6mtaB5kr1ELWhSBM2T7WFKC5qzbD1qQZMiaM625SktaFIETYqgeZatXnYImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBk%2BLvdBdc3d18X3sNb%2BXhcP957TW8FRN6RjnmMdr7E/SJ8mFPVfcpaFIETYqgT5RvmKaq%2BxT0jOphH5X357HdgvKhl5nQpAiaFEGTImhSBE2KoEkRNCmCJkXQpAiaFEGTImhSBE2KoEnx%2BuiC6m/uxmi/GmtCzyjHPEZ7f4I%2BUT7sqeo%2BBU2KoEkR9InyDdNUdZ%2BCnlE97KPy/jy2W1A%2B9DITmhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQpXh9dUP3N3RjtV2NN6BnlmMdo70/QJ8qHPVXdp6BJETQpgj5RvmGaqu5T0DOqh31U3p/HdgvKh15mQpMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQfMsV3c3ay9hlqBJETQpguZsW73cGEPQxAias2x5Oo8haM6w9ZjHEDQxguZJ9jCdx/AP/vzFXkI%2BMqFZtLeYxzChmbHHkI8EzRhj3xFPXVzeXj%2BuvQh4La6hSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImRdCk/AB0SGq8ECCwWwAAAABJRU5ErkJggg%3D%3D%22%2C%20%22sizes%22%3A%20%22180x180%22%2C%20%22type%22%3A%20%22image/png%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%7D" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-muted: #F3EFE9;
+      --text: #1F2421;
+      --text-muted: #646B66;
+      --border: #E7E1D8;
+      --accent: #3D6B58;
+      --accent-soft: #E9F2EE;
+    }
+    html.dark {
+      --bg: #141715;
+      --surface: #1E221F;
+      --surface-muted: #282D29;
+      --text: #F2F4F2;
+      --text-muted: #A1A8A3;
+      --border: #2F3631;
+      --accent: #68A88D;
+      --accent-soft: #1F332B;
+    }
+    body {
+      font-family: 'Noto Sans KR', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .surface-muted {
+      background-color: var(--surface-muted);
+    }
+    .text-muted {
+      color: var(--text-muted);
+    }
+    .border-theme {
+      border-color: var(--border);
+    }
+    .accent-bg {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .accent-soft-bg {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen overflow-x-hidden antialiased">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 border-b border-theme backdrop-blur-md bg-opacity-90" style="background-color: var(--surface);">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl accent-bg flex items-center justify-center shrink-0 shadow-sm">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-base font-bold tracking-tight truncate">온하루 다이어리</h1>
+          <p id="header-subtitle" class="text-xs text-muted truncate">유선호님의 모든 하루를 담는 공간</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button type="button" id="btn-quick-write" class="accent-bg px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 hover:opacity-90 transition cursor-pointer">
+          <i data-lucide="pen-line" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">새 일기</span>
+        </button>
+        <button type="button" id="btn-backup-modal" title="데이터 백업 및 프로필" class="p-2 rounded-xl surface-muted hover:opacity-80 transition cursor-pointer">
+          <i data-lucide="settings" class="w-4 h-4"></i>
+        </button>
+        <button type="button" id="btn-theme-toggle" title="테마 전환" class="p-2 rounded-xl surface-muted hover:opacity-80 transition cursor-pointer">
+          <i data-lucide="moon" id="theme-icon" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="max-w-5xl mx-auto px-4 flex items-center gap-1 overflow-x-auto no-scrollbar pb-2">
+      <button type="button" data-tab="today" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition cursor-pointer">오늘</button>
+      <button type="button" data-tab="diary" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition cursor-pointer">일기장</button>
+      <button type="button" data-tab="calendar" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition cursor-pointer">캘린더</button>
+      <button type="button" data-tab="tasks" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition cursor-pointer">할 일 · 습관</button>
+      <button type="button" data-tab="notes" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition cursor-pointer">메모 · 통계</button>
+    </nav>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-5xl mx-auto px-4 py-5 pb-16">
+    <!-- TAB: TODAY -->
+    <section id="tab-today" class="tab-panel space-y-5">
+      <!-- Greeting & Summary Banner -->
+      <div class="card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium accent-soft-bg">
+            <span id="today-date-badge">2026년 12월 3일 목요일</span>
+          </div>
+          <h2 id="greeting-title" class="text-xl sm:text-2xl font-bold tracking-tight">안녕하세요, 유선호님</h2>
+          <p id="profile-motto-display" class="text-sm text-muted">오늘의 생각, 감정, 할 일을 한곳에 차곡차곡 기록해 보세요.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-2.5 shrink-0">
+          <div class="surface-muted rounded-xl px-3.5 py-2.5 text-center">
+            <div id="stat-diary-count" class="text-lg font-bold">0</div>
+            <div class="text-[11px] text-muted">총 일기</div>
+          </div>
+          <div class="surface-muted rounded-xl px-3.5 py-2.5 text-center">
+            <div id="stat-task-done" class="text-lg font-bold">0/0</div>
+            <div class="text-[11px] text-muted">오늘 할 일</div>
+          </div>
+          <div class="surface-muted rounded-xl px-3.5 py-2.5 text-center">
+            <div id="stat-note-count" class="text-lg font-bold">0</div>
+            <div class="text-[11px] text-muted">저장 메모</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <!-- Quick Diary Form -->
+        <div class="lg:col-span-2 card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base flex items-center gap-2">
+              <i data-lucide="feather" class="w-4 h-4"></i>
+              오늘의 기록 남기기
+            </h3>
+            <span class="text-xs text-muted">자동 저장 지원</span>
+          </div>
+
+          <form id="quick-diary-form" class="space-y-3.5">
+            <div>
+              <label class="block text-xs font-medium text-muted mb-1.5">오늘 기분은 어떤가요?</label>
+              <div id="quick-mood-picker" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="quick-title" class="block text-xs font-medium text-muted mb-1">제목</label>
+                <input id="quick-title" type="text" placeholder="오늘 하루를 한 줄로 표현한다면?" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600/30" required />
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <div>
+                  <label for="quick-date" class="block text-xs font-medium text-muted mb-1">날짜</label>
+                  <input id="quick-date" type="date" class="w-full px-3 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600/30" required />
+                </div>
+                <div>
+                  <label for="quick-weather" class="block text-xs font-medium text-muted mb-1">날씨</label>
+                  <select id="quick-weather" class="w-full px-3 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none">
+                    <option value="☀️ 맑음">☀️ 맑음</option>
+                    <option value="⛅ 구름">⛅ 구름</option>
+                    <option value="🌧️ 비">🌧️ 비</option>
+                    <option value="❄️ 눈">❄️ 눈</option>
+                    <option value="🌬️ 쌀쌀함">🌬️ 쌀쌀함</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label for="quick-content" class="block text-xs font-medium text-muted mb-1">내용</label>
+              <textarea id="quick-content" rows="4" placeholder="오늘 있었던 일, 떠오른 생각, 감사했던 순간을 자유롭게 적어보세요..." class="w-full px-3.5 py-2.5 rounded-xl border border-theme bg-transparent text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-emerald-600/30" required></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="quick-gratitude" class="block text-xs font-medium text-muted mb-1">오늘의 감사 / 하이라이트</label>
+                <input id="quick-gratitude" type="text" placeholder="예: 따뜻한 커피 한 잔과 여유" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600/30" />
+              </div>
+              <div>
+                <label for="quick-tags" class="block text-xs font-medium text-muted mb-1">태그 (쉼표로 구분)</label>
+                <input id="quick-tags" type="text" placeholder="예: 일상, 회고, 운동" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600/30" />
+              </div>
+            </div>
+
+            <div class="flex justify-end pt-1">
+              <button type="submit" class="accent-bg px-5 py-2.5 rounded-xl text-sm font-semibold hover:opacity-90 transition cursor-pointer flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4"></i>
+                일기 저장하기
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Today's Tasks & Quick Habits -->
+        <div class="space-y-5">
+          <div class="card rounded-2xl p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base flex items-center gap-2">
+                <i data-lucide="check-square" class="w-4 h-4"></i>
+                오늘의 할 일
+              </h3>
+              <button type="button" data-jump="tasks" class="text-xs font-medium text-muted hover:underline cursor-pointer">전체 보기</button>
+            </div>
+            <form id="today-task-form" class="flex gap-2">
+              <input id="today-task-input" type="text" placeholder="할 일 추가..." class="flex-1 min-w-0 px-3 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none" />
+              <button type="submit" class="accent-bg px-3.5 py-2 rounded-xl text-xs font-semibold shrink-0 cursor-pointer">추가</button>
+            </form>
+            <ul id="today-task-list" class="space-y-2 max-h-56 overflow-y-auto"></ul>
+          </div>
+
+          <div class="card rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base flex items-center gap-2">
+                <i data-lucide="flame" class="w-4 h-4"></i>
+                오늘의 습관 체크
+              </h3>
+            </div>
+            <div id="today-habit-list" class="space-y-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: DIARY -->
+    <section id="tab-diary" class="tab-panel hidden space-y-4">
+      <div class="card rounded-2xl p-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div class="relative flex-1">
+          <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input id="diary-search" type="text" placeholder="일기 제목, 내용, 태그로 검색..." class="w-full pl-10 pr-4 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none" />
+        </div>
+        <div id="diary-mood-filter" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+      </div>
+
+      <div id="diary-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- TAB: CALENDAR -->
+    <section id="tab-calendar" class="tab-panel hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="lg:col-span-2 card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 id="calendar-month-label" class="text-lg font-bold">2026년 12월</h3>
+            <div class="flex items-center gap-1.5">
+              <button type="button" id="cal-prev" class="p-2 rounded-xl surface-muted hover:opacity-80 cursor-pointer"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+              <button type="button" id="cal-today" class="px-3 py-1.5 rounded-xl surface-muted text-xs font-medium hover:opacity-80 cursor-pointer">오늘</button>
+              <button type="button" id="cal-next" class="p-2 rounded-xl surface-muted hover:opacity-80 cursor-pointer"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="grid grid-cols-7 text-center text-xs font-semibold text-muted pb-1">
+            <div class="text-rose-500">일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div class="text-blue-500">토</div>
+          </div>
+          <div id="calendar-grid" class="grid grid-cols-7 gap-1.5"></div>
+        </div>
+
+        <div class="card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 id="cal-selected-date-title" class="font-bold text-base">선택한 날짜</h3>
+            <button type="button" id="cal-add-entry-btn" class="accent-soft-bg px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">이 날 일기 쓰기</button>
+          </div>
+          <div id="cal-day-detail" class="space-y-3 text-sm"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: TASKS & HABITS -->
+    <section id="tab-tasks" class="tab-panel hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <!-- Task Manager -->
+        <div class="card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base flex items-center gap-2">
+              <i data-lucide="list-todo" class="w-4 h-4"></i>
+              할 일 관리
+            </h3>
+            <div class="flex gap-1.5 text-xs">
+              <button type="button" data-task-filter="all" class="task-filter-btn px-2.5 py-1 rounded-lg font-medium cursor-pointer">전체</button>
+              <button type="button" data-task-filter="active" class="task-filter-btn px-2.5 py-1 rounded-lg font-medium cursor-pointer">진행중</button>
+              <button type="button" data-task-filter="done" class="task-filter-btn px-2.5 py-1 rounded-lg font-medium cursor-pointer">완료</button>
+            </div>
+          </div>
+
+          <form id="full-task-form" class="flex flex-col sm:flex-row gap-2">
+            <input id="full-task-input" type="text" placeholder="새 할 일을 입력하세요..." class="flex-1 px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none" required />
+            <select id="full-task-cat" class="px-3 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none">
+              <option value="일상">일상</option>
+              <option value="업무">업무</option>
+              <option value="자기계발">자기계발</option>
+              <option value="건강">건강</option>
+            </select>
+            <button type="submit" class="accent-bg px-4 py-2 rounded-xl text-sm font-semibold cursor-pointer shrink-0">추가</button>
+          </form>
+
+          <ul id="full-task-list" class="space-y-2"></ul>
+        </div>
+
+        <!-- Habit Tracker -->
+        <div class="card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              주간 습관 트래커
+            </h3>
+          </div>
+
+          <form id="habit-form" class="flex gap-2">
+            <input id="habit-input" type="text" placeholder="만들고 싶은 습관 (예: 물 1.5L 마시기)" class="flex-1 px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm focus:outline-none" required />
+            <button type="submit" class="accent-bg px-4 py-2 rounded-xl text-sm font-semibold cursor-pointer shrink-0">등록</button>
+          </form>
+
+          <div id="full-habit-list" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: NOTES & STATS -->
+    <section id="tab-notes" class="tab-panel hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <!-- Quick Notes -->
+        <div class="lg:col-span-2 card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base flex items-center gap-2">
+              <i data-lucide="sticky-note" class="w-4 h-4"></i>
+              빠른 메모 · 아이디어 보드
+            </h3>
+          </div>
+
+          <form id="note-form" class="space-y-2.5 surface-muted p-3.5 rounded-xl">
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="note-title" type="text" placeholder="메모 제목" class="flex-1 px-3 py-2 rounded-xl border border-theme bg-white/70 dark:bg-black/20 text-sm focus:outline-none" required />
+              <select id="note-color" class="px-3 py-2 rounded-xl border border-theme bg-white/70 dark:bg-black/20 text-sm focus:outline-none">
+                <option value="amber">따뜻한 노랑</option>
+                <option value="emerald">차분한 그린</option>
+                <option value="sky">맑은 블루</option>
+                <option value="rose">포근한 로즈</option>
+              </select>
+            </div>
+            <textarea id="note-body" rows="2" placeholder="떠오른 생각, 읽고 싶은 책, 기억해 둘 메모를 적어두세요..." class="w-full px-3 py-2 rounded-xl border border-theme bg-white/70 dark:bg-black/20 text-sm focus:outline-none" required></textarea>
+            <div class="flex justify-end">
+              <button type="submit" class="accent-bg px-4 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">메모 저장</button>
+            </div>
+          </form>
+
+          <div id="notes-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </div>
+
+        <!-- Mood Stats Chart -->
+        <div class="card rounded-2xl p-5 space-y-4">
+          <h3 class="font-bold text-base flex items-center gap-2">
+            <i data-lucide="bar-chart-2" class="w-4 h-4"></i>
+            기분 분포 통계
+          </h3>
+          <div class="relative h-64 w-full">
+            <canvas id="mood-chart"></canvas>
+          </div>
+          <div id="insights-summary" class="surface-muted rounded-xl p-3.5 text-xs space-y-1.5 text-muted"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Diary Editor Modal -->
+  <div id="diary-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
+    <div class="card w-full max-w-lg rounded-2xl p-5 space-y-4 max-h-[90vh] overflow-y-auto shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 id="diary-modal-title" class="font-bold text-lg">일기 작성</h3>
+        <button type="button" id="close-diary-modal" class="p-1.5 rounded-lg surface-muted cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <form id="modal-diary-form" class="space-y-3.5">
+        <input type="hidden" id="modal-diary-id" />
+        <div>
+          <label class="block text-xs font-medium text-muted mb-1.5">기분</label>
+          <div id="modal-mood-picker" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label for="modal-diary-date" class="block text-xs font-medium text-muted mb-1">날짜</label>
+            <input id="modal-diary-date" type="date" class="w-full px-3 py-2 rounded-xl border border-theme bg-transparent text-sm" required />
+          </div>
+          <div>
+            <label for="modal-diary-weather" class="block text-xs font-medium text-muted mb-1">날씨</label>
+            <select id="modal-diary-weather" class="w-full px-3 py-2 rounded-xl border border-theme bg-transparent text-sm">
+              <option value="☀️ 맑음">☀️ 맑음</option>
+              <option value="⛅ 구름">⛅ 구름</option>
+              <option value="🌧️ 비">🌧️ 비</option>
+              <option value="❄️ 눈">❄️ 눈</option>
+              <option value="🌬️ 쌀쌀함">🌬️ 쌀쌀함</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="modal-diary-title-input" class="block text-xs font-medium text-muted mb-1">제목</label>
+          <input id="modal-diary-title-input" type="text" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm" required />
+        </div>
+        <div>
+          <label for="modal-diary-content" class="block text-xs font-medium text-muted mb-1">내용</label>
+          <textarea id="modal-diary-content" rows="5" class="w-full px-3.5 py-2.5 rounded-xl border border-theme bg-transparent text-sm leading-relaxed" required></textarea>
+        </div>
+        <div>
+          <label for="modal-diary-gratitude" class="block text-xs font-medium text-muted mb-1">오늘의 감사 / 하이라이트</label>
+          <input id="modal-diary-gratitude" type="text" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm" />
+        </div>
+        <div>
+          <label for="modal-diary-tags" class="block text-xs font-medium text-muted mb-1">태그 (쉼표 구분)</label>
+          <input id="modal-diary-tags" type="text" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm" />
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="cancel-diary-modal" class="px-4 py-2 rounded-xl surface-muted text-sm font-medium cursor-pointer">취소</button>
+          <button type="submit" class="accent-bg px-5 py-2 rounded-xl text-sm font-semibold cursor-pointer">저장</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Settings & Backup Modal -->
+  <div id="settings-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
+    <div class="card w-full max-w-md rounded-2xl p-5 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 class="font-bold text-lg">내 프로필 및 데이터 관리</h3>
+        <button type="button" id="close-settings-modal" class="p-1.5 rounded-lg surface-muted cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <form id="profile-form" class="space-y-3">
+        <div>
+          <label for="profile-name" class="block text-xs font-medium text-muted mb-1">이름 / 닉네임</label>
+          <input id="profile-name" type="text" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm" required />
+        </div>
+        <div>
+          <label for="profile-motto" class="block text-xs font-medium text-muted mb-1">나만의 한 줄 소개</label>
+          <input id="profile-motto" type="text" class="w-full px-3.5 py-2 rounded-xl border border-theme bg-transparent text-sm" />
+        </div>
+        <button type="submit" class="w-full accent-bg py-2 rounded-xl text-sm font-semibold cursor-pointer">프로필 저장</button>
+      </form>
+
+      <div class="border-t border-theme pt-4 space-y-2.5">
+        <p class="text-xs font-semibold text-muted">데이터 백업 및 복원 (JSON)</p>
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" id="btn-export-json" class="surface-muted py-2 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 hover:opacity-80 cursor-pointer">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            전체 내보내기
+          </button>
+          <label class="surface-muted py-2 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 hover:opacity-80 cursor-pointer">
+            <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+            백업 불러오기
+            <input id="input-import-json" type="file" accept=".json" class="hidden" />
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Delete Modal -->
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
+    <div class="card w-full max-w-xs rounded-2xl p-5 space-y-4 shadow-xl text-center">
+      <p id="confirm-message" class="text-sm font-medium">정말 삭제하시겠습니까?</p>
+      <div class="flex gap-2 justify-center">
+        <button type="button" id="confirm-cancel" class="px-4 py-2 rounded-xl surface-muted text-xs font-semibold cursor-pointer">취소</button>
+        <button type="button" id="confirm-ok" class="px-4 py-2 rounded-xl bg-rose-600 text-white text-xs font-semibold cursor-pointer">삭제</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-neutral-900 text-white text-xs font-medium shadow-lg"></div>
+
+  <script>
+    const STORAGE_KEY = 'onharu_diary_v1';
+    const TODAY_STR = '2026-12-03';
+
+    const MOODS = [
+      { id: 'happy', emoji: '😊', label: '행복', color: '#F59E0B' },
+      { id: 'calm', emoji: '😌', label: '평온', color: '#10B981' },
+      { id: 'proud', emoji: '✨', label: '뿌듯', color: '#6366F1' },
+      { id: 'tired', emoji: '🥱', label: '피곤', color: '#8B5CF6' },
+      { id: 'blue', emoji: '🌧️', label: '우울', color: '#64748B' },
+      { id: 'excited', emoji: '🔥', label: '설렘', color: '#EF4444' }
+    ];
+
+    const defaultState = {
+      theme: 'light',
+      profile: {
+        name: '유선호',
+        motto: '오늘의 생각, 감정, 할 일을 한곳에 차곡차곡 기록해 보세요.'
+      },
+      diaries: [
+        {
+          id: 'd-1',
+          date: '2026-12-03',
+          mood: 'calm',
+          weather: '🌬️ 쌀쌀함',
+          title: '나만의 다이어리 앱을 시작한 날',
+          content: '내 모든 생각과 일정, 메모를 한눈에 모아둘 수 있는 나만의 공간이 생겼다. 매일 짧게라도 하루를 돌아보며 기록하는 습관을 들여야지.',
+          gratitude: '새로운 도구를 만들어 보며 느낀 설렘',
+          tags: ['시작', '기록', '일상']
+        },
+        {
+          id: 'd-2',
+          date: '2026-12-01',
+          mood: 'proud',
+          weather: '☀️ 맑음',
+          title: '12월 첫날, 연말 목표 정리하기',
+          content: '벌써 올해의 마지막 달이다. 남은 한 달 동안 미뤄뒀던 책 한 권을 완독하고, 주 3회 가볍게 러닝하는 목표를 세웠다.',
+          gratitude: '건강하게 한 해의 마지막 달을 맞이한 것',
+          tags: ['12월', '목표', '회고']
+        },
+        {
+          id: 'd-3',
+          date: '2026-11-28',
+          mood: 'happy',
+          weather: '⛅ 구름',
+          title: '주말 산책과 따뜻한 아메리카노',
+          content: '오랜만에 여유롭게 동네를 한 바퀴 걸었다. 공기가 차가워졌지만 햇살이 좋아 기분이 한결 가벼워졌다.',
+          gratitude: '여유로운 주말 오후 시간',
+          tags: ['주말', '산책', '휴식']
+        }
+      ],
+      tasks: [
+        { id: 't-1', text: '오늘의 첫 일기 작성해보기', category: '일상', done: false },
+        { id: 't-2', text: '물 1.5L 이상 마시기', category: '건강', done: true },
+        { id: 't-3', text: '이번 주 주요 일정 캘린더에 정리하기', category: '업무', done: false }
+      ],
+      habits: [
+        { id: 'h-1', name: '하루 10분 일기 쓰기', days: [true, true, false, true, false, false, false] },
+        { id: 'h-2', name: '가벼운 스트레칭 15분', days: [true, false, true, true, false, false, false] },
+        { id: 'h-3', name: '독서 20페이지', days: [false, true, true, false, false, false, false] }
+      ],
+      notes: [
+        {
+          id: 'n-1',
+          title: '연말에 읽고 싶은 책 리스트',
+          body: '생각에 관한 생각, 데미안 다시 읽기, 에세이 한 권 고르기',
+          color: 'amber'
+        },
+        {
+          id: 'n-2',
+          title: '주말에 가볼 만한 곳',
+          body: '조용한 북카페 탐방하고 한강 공원 저녁 산책하기',
+          color: 'emerald'
+        }
+      ]
+    };
+
+    let state = loadState();
+    let activeTab = 'today';
+    let quickMood = 'calm';
+    let modalMood = 'calm';
+    let diaryFilterMood = 'all';
+    let diarySearchQuery = '';
+    let taskFilter = 'all';
+    let calYear = 2026;
+    let calMonth = 11; // 0-indexed (11 = December)
+    let calSelectedDate = TODAY_STR;
+    let moodChartInstance = null;
+    let pendingConfirmCallback = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return { ...defaultState, ...parsed };
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(defaultState));
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        el.classList.add('hidden');
+      }, 2400);
+    }
+
+    function openConfirm(msg, onConfirm) {
+      document.getElementById('confirm-message').textContent = msg;
+      pendingConfirmCallback = onConfirm;
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeConfirm() {
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      pendingConfirmCallback = null;
+    }
+
+    function applyTheme() {
+      const root = document.documentElement;
+      const icon = document.getElementById('theme-icon');
+      if (state.theme === 'dark') {
+        root.classList.add('dark');
+        icon.setAttribute('data-lucide', 'sun');
+      } else {
+        root.classList.remove('dark');
+        icon.setAttribute('data-lucide', 'moon');
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderMoodPicker(containerId, selectedId, onSelect) {
+      const el = document.getElementById(containerId);
+      el.innerHTML = MOODS.map(m => {
+        const active = m.id === selectedId;
+        return `<button type="button" data-mood="${m.id}" class="px-3 py-1.5 rounded-xl text-xs font-medium border transition cursor-pointer flex items-center gap-1.5 ${
+          active ? 'accent-bg border-transparent shadow-sm' : 'border-theme surface-muted hover:opacity-85'
+        }">
+          <span>${m.emoji}</span><span>${m.label}</span>
+        </button>`;
+      }).join('');
+      el.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => onSelect(btn.dataset.mood));
+      });
+    }
+
+    function switchTab(tabId) {
+      activeTab = tabId;
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${tabId}`).classList.remove('hidden');
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        if (btn.dataset.tab === tabId) {
+          btn.classList.add('accent-soft-bg', 'font-semibold');
+        } else {
+          btn.classList.remove('accent-soft-bg', 'font-semibold');
+        }
+      });
+      if (tabId === 'notes') {
+        renderChart();
+      }
+      if (tabId === 'calendar') {
+        renderCalendar();
+      }
+    }
+
+    function renderProfileAndStats() {
+      const name = state.profile.name || '나';
+      document.getElementById('header-subtitle').textContent = `${name}님의 모든 하루를 담는 공간`;
+      document.getElementById('greeting-title').textContent = `안녕하세요, ${name}님`;
+      document.getElementById('profile-motto-display').textContent = state.profile.motto || '';
+      document.getElementById('stat-diary-count').textContent = state.diaries.length;
+      const doneCount = state.tasks.filter(t => t.done).length;
+      document.getElementById('stat-task-done').textContent = `${doneCount}/${state.tasks.length}`;
+      document.getElementById('stat-note-count').textContent = state.notes.length;
+    }
+
+    function renderTodayTasksAndHabits() {
+      const taskUl = document.getElementById('today-task-list');
+      if (state.tasks.length === 0) {
+        taskUl.innerHTML = `<li class="text-xs text-muted py-4 text-center">등록된 할 일이 없습니다.</li>`;
+      } else {
+        taskUl.innerHTML = state.tasks.slice(0, 5).map(t => `
+          <li class="flex items-center justify-between gap-2 p-2.5 rounded-xl surface-muted">
+            <label class="flex items-center gap-2.5 min-w-0 cursor-pointer flex-1">
+              <input type="checkbox" data-toggle-task="${t.id}" ${t.done ? 'checked' : ''} class="w-4 h-4 accent-emerald-700 rounded cursor-pointer shrink-0" />
+              <span class="text-sm truncate ${t.done ? 'line-through text-muted' : ''}">${escapeHtml(t.text)}</span>
+            </label>
+            <span class="text-[10px] px-2 py-0.5 rounded-md border border-theme text-muted shrink-0">${escapeHtml(t.category)}</span>
+          </li>
+        `).join('');
+      }
+
+      const habitEl = document.getElementById('today-habit-list');
+      const todayIdx = 3; // Thursday (index 3 in Mon..Sun or similar)
+      habitEl.innerHTML = state.habits.map(h => {
+        const checked = !!h.days[todayIdx];
+        const streak = h.days.filter(Boolean).length;
+        return `
+          <button type="button" data-toggle-today-habit="${h.id}" class="w-full flex items-center justify-between p-2.5 rounded-xl border transition cursor-pointer ${
+            checked ? 'accent-soft-bg border-emerald-500/30' : 'border-theme surface-muted'
+          }">
+            <span class="text-sm font-medium flex items-center gap-2">
+              <span>${checked ? '✅' : '⬜'}</span>
+              <span>${escapeHtml(h.name)}</span>
+            </span>
+            <span class="text-xs text-muted">주 ${streak}일</span>
+          </button>
+        `;
+      }).join('');
+
+      taskUl.querySelectorAll('[data-toggle-task]').forEach(cb => {
+        cb.addEventListener('change', () => toggleTask(cb.dataset.toggleTask));
+      });
+      habitEl.querySelectorAll('[data-toggle-today-habit]').forEach(btn => {
+        btn.addEventListener('click', () => toggleHabitDay(btn.dataset.toggleTodayHabit, todayIdx));
+      });
+    }
+
+    function renderDiaryList() {
+      const filterEl = document.getElementById('diary-mood-filter');
+      const filters = [{ id: 'all', emoji: '📚', label: '전체' }, ...MOODS];
+      filterEl.innerHTML = filters.map(f => `
+        <button type="button" data-filter-mood="${f.id}" class="px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap transition cursor-pointer ${
+          diaryFilterMood === f.id ? 'accent-bg' : 'surface-muted hover:opacity-80'
+        }">${f.emoji} ${f.label}</button>
+      `).join('');
+      filterEl.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          diaryFilterMood = btn.dataset.filterMood;
+          renderDiaryList();
+        });
+      });
+
+      const q = diarySearchQuery.trim().toLowerCase();
+      const filtered = [...state.diaries]
+        .sort((a, b) => b.date.localeCompare(a.date))
+        .filter(d => {
+          if (diaryFilterMood !== 'all' && d.mood !== diaryFilterMood) return false;
+          if (!q) return true;
+          return (
+            d.title.toLowerCase().includes(q) ||
+            d.content.toLowerCase().includes(q) ||
+            (d.tags || []).some(t => t.toLowerCase().includes(q))
+          );
+        });
+
+      const listEl = document.getElementById('diary-list');
+      if (filtered.length === 0) {
+        listEl.innerHTML = `
+          <div class="md:col-span-2 card rounded-2xl p-10 text-center space-y-2">
+            <p class="text-sm font-medium">조건에 맞는 일기가 아직 없어요.</p>
+            <p class="text-xs text-muted">새로운 일기를 작성해 첫 페이지를 채워보세요.</p>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(d => {
+        const moodObj = MOODS.find(m => m.id === d.mood) || MOODS[0];
+        return `
+          <article class="card rounded-2xl p-5 flex flex-col justify-between gap-3">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2 text-xs text-muted">
+                  <span class="font-semibold text-sm">${moodObj.emoji}</span>
+                  <span>${escapeHtml(d.date)}</span>
+                  <span>·</span>
+                  <span>${escapeHtml(d.weather || '')}</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-diary="${d.id}" class="p-1.5 rounded-lg surface-muted hover:opacity-80 cursor-pointer" title="수정">
+                    <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button type="button" data-del-diary="${d.id}" class="p-1.5 rounded-lg surface-muted text-rose-500 hover:opacity-80 cursor-pointer" title="삭제">
+                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+              <h4 class="font-bold text-base">${escapeHtml(d.title)}</h4>
+              <p class="text-sm text-muted leading-relaxed whitespace-pre-line">${escapeHtml(d.content)}</p>
+              ${d.gratitude ? `<div class="surface-muted rounded-xl px-3 py-2 text-xs"><span class="font-semibold">✨ 감사/하이라이트:</span> ${escapeHtml(d.gratitude)}</div>` : ''}
+            </div>
+            ${(d.tags && d.tags.length) ? `
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${d.tags.map(t => `<span class="px-2.5 py-0.5 rounded-full text-[11px] accent-soft-bg font-medium">#${escapeHtml(t)}</span>`).join('')}
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+
+      listEl.querySelectorAll('[data-edit-diary]').forEach(btn => {
+        btn.addEventListener('click', () => openDiaryModal(btn.dataset.editDiary));
+      });
+      listEl.querySelectorAll('[data-del-diary]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openConfirm('이 일기를 삭제하시겠습니까?', () => {
+            state.diaries = state.diaries.filter(x => x.id !== btn.dataset.delDiary);
+            saveState();
+            renderAll();
+            showToast('일기가 삭제되었습니다.');
+          });
+        });
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderCalendar() {
+      document.getElementById('calendar-month-label').textContent = `${calYear}년 ${calMonth + 1}월`;
+      const firstDay = new Date(calYear, calMonth, 1).getDay();
+      const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+      const grid = document.getElementById('calendar-grid');
+      let html = '';
+
+      for (let i = 0; i < firstDay; i++) {
+        html += `<div class="h-14 sm:h-16 rounded-xl"></div>`;
+      }
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const mm = String(calMonth + 1).padStart(2, '0');
+        const dd = String(d).padStart(2, '0');
+        const dateStr = `${calYear}-${mm}-${dd}`;
+        const dayEntries = state.diaries.filter(x => x.date === dateStr);
+        const isSelected = dateStr === calSelectedDate;
+        const isToday = dateStr === TODAY_STR;
+        const moodEmoji = dayEntries.length ? (MOODS.find(m => m.id === dayEntries[0].mood)?.emoji || '📝') : '';
+
+        html += `
+          <button type="button" data-cal-date="${dateStr}" class="h-14 sm:h-16 rounded-xl p-1.5 flex flex-col items-center justify-between border transition cursor-pointer ${
+            isSelected ? 'accent-bg border-transparent shadow-sm' : isToday ? 'accent-soft-bg border-emerald-500/40' : 'border-theme surface-muted hover:opacity-85'
+          }">
+            <span class="text-xs font-semibold">${d}</span>
+            <span class="text-sm leading-none">${moodEmoji}</span>
+          </button>
+        `;
+      }
+      grid.innerHTML = html;
+      grid.querySelectorAll('[data-cal-date]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          calSelectedDate = btn.dataset.calDate;
+          renderCalendar();
+        });
+      });
+
+      renderCalendarDayDetail();
+    }
+
+    function renderCalendarDayDetail() {
+      document.getElementById('cal-selected-date-title').textContent = calSelectedDate;
+      const entries = state.diaries.filter(d => d.date === calSelectedDate);
+      const detail = document.getElementById('cal-day-detail');
+      if (entries.length === 0) {
+        detail.innerHTML = `
+          <div class="surface-muted rounded-xl p-4 text-center text-xs text-muted space-y-1">
+            <p>이 날짜에 작성된 일기가 없습니다.</p>
+            <p>'이 날 일기 쓰기'를 눌러 기록을 남겨보세요.</p>
+          </div>
+        `;
+      } else {
+        detail.innerHTML = entries.map(e => {
+          const m = MOODS.find(x => x.id === e.mood) || MOODS[0];
+          return `
+            <div class="surface-muted rounded-xl p-3.5 space-y-1.5">
+              <div class="flex items-center justify-between text-xs text-muted">
+                <span>${m.emoji} ${m.label} · ${escapeHtml(e.weather || '')}</span>
+                <button type="button" data-cal-edit="${e.id}" class="underline cursor-pointer">수정</button>
+              </div>
+              <h4 class="font-bold text-sm">${escapeHtml(e.title)}</h4>
+              <p class="text-xs text-muted leading-relaxed whitespace-pre-line">${escapeHtml(e.content)}</p>
+            </div>
+          `;
+        }).join('');
+        detail.querySelectorAll('[data-cal-edit]').forEach(btn => {
+          btn.addEventListener('click', () => openDiaryModal(btn.dataset.calEdit));
+        });
+      }
+    }
+
+    function renderFullTasksAndHabits() {
+      document.querySelectorAll('.task-filter-btn').forEach(btn => {
+        if (btn.dataset.taskFilter === taskFilter) {
+          btn.classList.add('accent-bg');
+          btn.classList.remove('surface-muted');
+        } else {
+          btn.classList.remove('accent-bg');
+          btn.classList.add('surface-muted');
+        }
+      });
+
+      const filtered = state.tasks.filter(t => {
+        if (taskFilter === 'active') return !t.done;
+        if (taskFilter === 'done') return t.done;
+        return true;
+      });
+
+      const list = document.getElementById('full-task-list');
+      if (filtered.length === 0) {
+        list.innerHTML = `<li class="text-xs text-muted py-6 text-center">표시할 할 일이 없습니다.</li>`;
+      } else {
+        list.innerHTML = filtered.map(t => `
+          <li class="flex items-center justify-between gap-2 p-3 rounded-xl surface-muted">
+            <label class="flex items-center gap-2.5 min-w-0 flex-1 cursor-pointer">
+              <input type="checkbox" data-full-toggle="${t.id}" ${t.done ? 'checked' : ''} class="w-4 h-4 accent-emerald-700 rounded cursor-pointer shrink-0" />
+              <span class="text-sm truncate ${t.done ? 'line-through text-muted' : ''}">${escapeHtml(t.text)}</span>
+            </label>
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="text-[11px] px-2 py-0.5 rounded-md border border-theme text-muted">${escapeHtml(t.category)}</span>
+              <button type="button" data-del-task="${t.id}" class="text-rose-500 p-1 hover:opacity-75 cursor-pointer"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+            </div>
+          </li>
+        `).join('');
+      }
+
+      list.querySelectorAll('[data-full-toggle]').forEach(cb => {
+        cb.addEventListener('change', () => toggleTask(cb.dataset.fullToggle));
+      });
+      list.querySelectorAll('[data-del-task]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.tasks = state.tasks.filter(x => x.id !== btn.dataset.delTask);
+          saveState();
+          renderAll();
+          showToast('할 일이 삭제되었습니다.');
+        });
+      });
+
+      const dayLabels = ['월', '화', '수', '목', '금', '토', '일'];
+      const habitEl = document.getElementById('full-habit-list');
+      habitEl.innerHTML = state.habits.map(h => `
+        <div class="surface-muted rounded-xl p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold">${escapeHtml(h.name)}</span>
+            <button type="button" data-del-habit="${h.id}" class="text-rose-500 p-1 hover:opacity-75 cursor-pointer"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+          </div>
+          <div class="grid grid-cols-7 gap-1.5">
+            ${dayLabels.map((lbl, idx) => `
+              <button type="button" data-habit-id="${h.id}" data-day-idx="${idx}" class="py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
+                h.days[idx] ? 'accent-bg' : 'border border-theme bg-white/60 dark:bg-black/20 text-muted'
+              }">${lbl}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      habitEl.querySelectorAll('[data-habit-id]').forEach(btn => {
+        btn.addEventListener('click', () => toggleHabitDay(btn.dataset.habitId, Number(btn.dataset.dayIdx)));
+      });
+      habitEl.querySelectorAll('[data-del-habit]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.habits = state.habits.filter(x => x.id !== btn.dataset.delHabit);
+          saveState();
+          renderAll();
+          showToast('습관이 삭제되었습니다.');
+        });
+      });
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderNotes() {
+      const colorMap = {
+        amber: 'bg-amber-50 border-amber-200 dark:bg-amber-950/30 dark:border-amber-800/50',
+        emerald: 'bg-emerald-50 border-emerald-200 dark:bg-emerald-950/30 dark:border-emerald-800/50',
+        sky: 'bg-sky-50 border-sky-200 dark:bg-sky-950/30 dark:border-sky-800/50',
+        rose: 'bg-rose-50 border-rose-200 dark:bg-rose-950/30 dark:border-rose-800/50'
+      };
+      const grid = document.getElementById('notes-grid');
+      if (state.notes.length === 0) {
+        grid.innerHTML = `<div class="sm:col-span-2 text-xs text-muted py-6 text-center">저장된 메모가 없습니다.</div>`;
+        return;
+      }
+      grid.innerHTML = state.notes.map(n => `
+        <div class="rounded-2xl border p-4 space-y-2 ${colorMap[n.color] || colorMap.amber}">
+          <div class="flex items-start justify-between gap-2">
+            <h4 class="font-bold text-sm">${escapeHtml(n.title)}</h4>
+            <button type="button" data-del-note="${n.id}" class="text-muted hover:text-rose-500 cursor-pointer"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+          </div>
+          <p class="text-xs leading-relaxed text-muted whitespace-pre-line">${escapeHtml(n.body)}</p>
+        </div>
+      `).join('');
+
+      grid.querySelectorAll('[data-del-note]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.notes = state.notes.filter(x => x.id !== btn.dataset.delNote);
+          saveState();
+          renderAll();
+          showToast('메모가 삭제되었습니다.');
+        });
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderChart() {
+      const counts = MOODS.map(m => state.diaries.filter(d => d.mood === m.id).length);
+      const ctx = document.getElementById('mood-chart').getContext('2d');
+      if (moodChartInstance) {
+        moodChartInstance.destroy();
+      }
+      moodChartInstance = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: MOODS.map(m => `${m.emoji} ${m.label}`),
+          datasets: [{
+            data: counts,
+            backgroundColor: MOODS.map(m => m.color),
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                boxWidth: 12,
+                font: { size: 11 }
+              }
+            }
+          }
+        }
+      });
+
+      const total = state.diaries.length;
+      const topIdx = counts.indexOf(Math.max(...counts));
+      const topMood = MOODS[topIdx];
+      document.getElementById('insights-summary').innerHTML = `
+        <p><strong class="text-current">총 기록:</strong> 일기 ${total}편 · 메모 ${state.notes.length}개</p>
+        <p><strong class="text-current">가장 잦은 기분:</strong> ${total ? `${topMood.emoji} ${topMood.label} (${counts[topIdx]}회)` : '기록 대기중'}</p>
+      `;
+    }
+
+    function toggleTask(id) {
+      state.tasks = state.tasks.map(t => t.id === id ? { ...t, done: !t.done } : t);
+      saveState();
+      renderAll();
+    }
+
+    function toggleHabitDay(id, dayIdx) {
+      state.habits = state.habits.map(h => {
+        if (h.id !== id) return h;
+        const days = [...h.days];
+        days[dayIdx] = !days[dayIdx];
+        return { ...h, days };
+      });
+      saveState();
+      renderAll();
+    }
+
+    function openDiaryModal(editId = null, prefillDate = null) {
+      const modal = document.getElementById('diary-modal');
+      const idInput = document.getElementById('modal-diary-id');
+      const titleEl = document.getElementById('diary-modal-title');
+      if (editId) {
+        const entry = state.diaries.find(d => d.id === editId);
+        if (!entry) return;
+        titleEl.textContent = '일기 수정';
+        idInput.value = entry.id;
+        modalMood = entry.mood;
+        document.getElementById('modal-diary-date').value = entry.date;
+        document.getElementById('modal-diary-weather').value = entry.weather || '☀️ 맑음';
+        document.getElementById('modal-diary-title-input').value = entry.title;
+        document.getElementById('modal-diary-content').value = entry.content;
+        document.getElementById('modal-diary-gratitude').value = entry.gratitude || '';
+        document.getElementById('modal-diary-tags').value = (entry.tags || []).join(', ');
+      } else {
+        titleEl.textContent = '새 일기 작성';
+        idInput.value = '';
+        modalMood = 'calm';
+        document.getElementById('modal-diary-date').value = prefillDate || TODAY_STR;
+        document.getElementById('modal-diary-weather').value = '☀️ 맑음';
+        document.getElementById('modal-diary-title-input').value = '';
+        document.getElementById('modal-diary-content').value = '';
+        document.getElementById('modal-diary-gratitude').value = '';
+        document.getElementById('modal-diary-tags').value = '';
+      }
+      const onSelectModalMood = (m) => {
+        modalMood = m;
+        renderMoodPicker('modal-mood-picker', modalMood, onSelectModalMood);
+      };
+      renderMoodPicker('modal-mood-picker', modalMood, onSelectModalMood);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDiaryModal() {
+      const modal = document.getElementById('diary-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function renderAll() {
+      applyTheme();
+      renderProfileAndStats();
+      const onSelectQuickMood = (m) => {
+        quickMood = m;
+        renderMoodPicker('quick-mood-picker', quickMood, onSelectQuickMood);
+      };
+      renderMoodPicker('quick-mood-picker', quickMood, onSelectQuickMood);
+      renderTodayTasksAndHabits();
+      renderDiaryList();
+      renderFullTasksAndHabits();
+      renderNotes();
+      if (activeTab === 'calendar') renderCalendar();
+      if (activeTab === 'notes') renderChart();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // Event Listeners
+    document.getElementById('quick-date').value = TODAY_STR;
+
+    document.querySelectorAll('.nav-tab').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+    document.querySelectorAll('[data-jump]').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.jump));
+    });
+
+    document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      saveState();
+      applyTheme();
+    });
+
+    document.getElementById('btn-quick-write').addEventListener('click', () => openDiaryModal());
+    document.getElementById('close-diary-modal').addEventListener('click', closeDiaryModal);
+    document.getElementById('cancel-diary-modal').addEventListener('click', closeDiaryModal);
+
+    document.getElementById('quick-diary-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const tags = document.getElementById('quick-tags').value
+        .split(',').map(s => s.trim()).filter(Boolean);
+      state.diaries.unshift({
+        id: 'd-' + Date.now(),
+        date: document.getElementById('quick-date').value || TODAY_STR,
+        mood: quickMood,
+        weather: document.getElementById('quick-weather').value,
+        title: document.getElementById('quick-title').value.trim(),
+        content: document.getElementById('quick-content').value.trim(),
+        gratitude: document.getElementById('quick-gratitude').value.trim(),
+        tags
+      });
+      saveState();
+      e.target.reset();
+      document.getElementById('quick-date').value = TODAY_STR;
+      renderAll();
+      showToast('오늘의 일기가 저장되었습니다.');
+    });
+
+    document.getElementById('modal-diary-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const editId = document.getElementById('modal-diary-id').value;
+      const tags = document.getElementById('modal-diary-tags').value
+        .split(',').map(s => s.trim()).filter(Boolean);
+      const payload = {
+        date: document.getElementById('modal-diary-date').value || TODAY_STR,
+        mood: modalMood,
+        weather: document.getElementById('modal-diary-weather').value,
+        title: document.getElementById('modal-diary-title-input').value.trim(),
+        content: document.getElementById('modal-diary-content').value.trim(),
+        gratitude: document.getElementById('modal-diary-gratitude').value.trim(),
+        tags
+      };
+      if (editId) {
+        state.diaries = state.diaries.map(d => d.id === editId ? { ...d, ...payload } : d);
+        showToast('일기가 수정되었습니다.');
+      } else {
+        state.diaries.unshift({ id: 'd-' + Date.now(), ...payload });
+        showToast('새 일기가 저장되었습니다.');
+      }
+      saveState();
+      closeDiaryModal();
+      renderAll();
+    });
+
+    document.getElementById('today-task-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('today-task-input');
+      const text = input.value.trim();
+      if (!text) return;
+      state.tasks.unshift({ id: 't-' + Date.now(), text, category: '일상', done: false });
+      input.value = '';
+      saveState();
+      renderAll();
+    });
+
+    document.getElementById('full-task-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('full-task-input');
+      const text = input.value.trim();
+      if (!text) return;
+      const category = document.getElementById('full-task-cat').value;
+      state.tasks.unshift({ id: 't-' + Date.now(), text, category, done: false });
+      input.value = '';
+      saveState();
+      renderAll();
+      showToast('할 일이 추가되었습니다.');
+    });
+
+    document.querySelectorAll('.task-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        taskFilter = btn.dataset.taskFilter;
+        renderFullTasksAndHabits();
+      });
+    });
+
+    document.getElementById('habit-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('habit-input');
+      const name = input.value.trim();
+      if (!name) return;
+      state.habits.push({ id: 'h-' + Date.now(), name, days: [false, false, false, false, false, false, false] });
+      input.value = '';
+      saveState();
+      renderAll();
+      showToast('새 습관이 등록되었습니다.');
+    });
+
+    document.getElementById('note-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('note-title').value.trim();
+      const body = document.getElementById('note-body').value.trim();
+      const color = document.getElementById('note-color').value;
+      if (!title || !body) return;
+      state.notes.unshift({ id: 'n-' + Date.now(), title, body, color });
+      e.target.reset();
+      saveState();
+      renderAll();
+      showToast('메모가 저장되었습니다.');
+    });
+
+    document.getElementById('diary-search').addEventListener('input', (e) => {
+      diarySearchQuery = e.target.value;
+      renderDiaryList();
+    });
+
+    document.getElementById('cal-prev').addEventListener('click', () => {
+      calMonth--;
+      if (calMonth < 0) { calMonth = 11; calYear--; }
+      renderCalendar();
+    });
+    document.getElementById('cal-next').addEventListener('click', () => {
+      calMonth++;
+      if (calMonth > 11) { calMonth = 0; calYear++; }
+      renderCalendar();
+    });
+    document.getElementById('cal-today').addEventListener('click', () => {
+      calYear = 2026;
+      calMonth = 11;
+      calSelectedDate = TODAY_STR;
+      renderCalendar();
+    });
+    document.getElementById('cal-add-entry-btn').addEventListener('click', () => {
+      openDiaryModal(null, calSelectedDate);
+    });
+
+    // Settings & Backup Modal
+    document.getElementById('btn-backup-modal').addEventListener('click', () => {
+      document.getElementById('profile-name').value = state.profile.name || '';
+      document.getElementById('profile-motto').value = state.profile.motto || '';
+      const modal = document.getElementById('settings-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    });
+    document.getElementById('close-settings-modal').addEventListener('click', () => {
+      const modal = document.getElementById('settings-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    });
+    document.getElementById('profile-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      state.profile.name = document.getElementById('profile-name').value.trim() || '나';
+      state.profile.motto = document.getElementById('profile-motto').value.trim();
+      saveState();
+      renderAll();
+      document.getElementById('settings-modal').classList.add('hidden');
+      document.getElementById('settings-modal').classList.remove('flex');
+      showToast('프로필이 저장되었습니다.');
+    });
+
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `onharu-diary-backup-${TODAY_STR}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('전체 데이터가 JSON 파일로 저장되었습니다.');
+    });
+
+    document.getElementById('input-import-json').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const imported = JSON.parse(reader.result);
+          if (imported && Array.isArray(imported.diaries)) {
+            state = { ...defaultState, ...imported };
+            saveState();
+            renderAll();
+            showToast('백업 데이터를 불러왔습니다.');
+          } else {
+            showToast('올바른 다이어리 백업 파일이 아닙니다.');
+          }
+        } catch (err) {
+          showToast('파일을 읽는 중 오류가 발생했습니다.');
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    });
+
+    document.getElementById('confirm-cancel').addEventListener('click', closeConfirm);
+    document.getElementById('confirm-ok').addEventListener('click', () => {
+      if (pendingConfirmCallback) pendingConfirmCallback();
+      closeConfirm();
+    });
+
+    // Init
+    switchTab('today');
+    renderAll();
+  </script>
+</body>
+</html>
